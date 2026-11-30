@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "autopotrestock",
+  "version": "${version}",
+  "name": "Auto Pot & Restock",
+  "description": "Client-side auto healing potion thrower and hotbar potion restocker.",
+  "authors": ["RHAEGAL"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.rhs.autopot.AutoPotClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
